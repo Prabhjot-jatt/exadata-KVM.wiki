@@ -15,3 +15,5 @@ find /EXAVMIMAGES/GuestImages/${userDomainName} -type f|awk '{print "xfsdump -l 
 relinkEndTime=$(date +%s)
 reflinkTime=$(expr ${relinkEndTime} - ${relinkStartTime})
 echo "Reflink creation time for guest - ${userDomainName} :" ${reflinkTime}" seconds" 
+
+https://docs.oracle.com/en/operating-systems/oracle-linux/7/admin/ol7-admin-xfs.html
